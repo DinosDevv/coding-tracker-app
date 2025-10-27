@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="static/css/index.css">
+</head>
+<body>
+
+  <header>
+    <div class="left">
+      <a href="#">Logo</a>
+    </div>
+    <div class="right">
+      <a href="#">a</a>
+      <a href="#">b</a>
+      <a href="#">c</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div>Your Learning Items 0/N</div>
+    <div>Time Studied Today N hrs.</div>
+    <div>Streak: N Days</div>
+
+  </div>
+
+  <button onclick="toggle('add-list')">+</button>
+  <div style="display: none;" id="add-list" class="add_items">
+    <ul>
+      <li><a href="#">New Learning Item</a></li>
+      <li>
+        <a onclick="toggle('learning-items')">Add To Existing Item</a>
+        <div style="display: none;" id="learning-items" class="learning_items">
+          <ul>
+            <li><a href="#">Item 1</a></li>
+            <li><a href="#">Item 2</a></li>
+            <li><a href="#">Item 3</a></li>
+            <li><a href="#">Item 4</a></li>
+          </ul>
+        </div>      
+      </li>
+    </ul>
+  </div>
+
+  <script src="static/js/index.js"></script>
+
+</body>
+</html>
